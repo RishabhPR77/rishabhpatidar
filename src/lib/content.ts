@@ -149,7 +149,7 @@ export const featured: Project[] = [
     ],
     thumb: "/thumbnails/ai-interview.webp",
     github: "https://github.com/RishabhPR77/ai-interview",
-    live: "https://tejaskrit-rishabh.koreacentral.cloudapp.azure.com/",
+    live: "https://tejaskrit-interview.app/",
   },
   {
     title: "SponsorWise",
